@@ -1,0 +1,73 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fffbe6;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+.branding .logo {
+  width: 80px;
+}
+
+h1 {
+  color: #f5a623;
+}
+
+.form-box {
+  background: #fff8dc;
+  padding: 20px;
+  border: 2px solid #f5a623;
+  border-radius: 10px;
+  width: 300px;
+  margin: auto;
+}
+
+.tab {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  background-color: #ffe08a;
+  border: none;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background-color: #f5a623;
+  color: white;
+}
+
+.form {
+  display: none;
+}
+
+.form.active {
+  display: block;
+}
+
+input, select, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button[type="submit"] {
+  background-color: #f5a623;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
